@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Online Student Library System</title>
+    <link rel="stylesheet" href="my.css">
+</head>
+<body>
+
+<header>
+    <h1>Online Student Library System</h1>
+</header>
+
+<main>
+    <!-- Login Form -->
+    <section class="form-container">
+        <h2>Student Login</h2>
+        <form action="backend.php" method="POST">
+            <input type="hidden" name="action" value="login">
+            <label for="student_id">Student ID</label>
+            <input type="text" id="student_id" name="student_id" required>
+
+            <label for="password">Password</label>
+            <input type="password" id="password" name="password" required>
+
+            <button type="submit">Login</button>
+        </form>
+    </section>
+
+    <!-- Registration Form -->
+    <section class="form-container">
+        <h2>Student Registration</h2>
+        <form action="backend.php" method="POST">
+            <input type="hidden" name="action" value="register">
+            <label for="student_name">Full Name</label>
+            <input type="text" id="student_name" name="student_name" required>
+
+            <label for="reg_student_id">Student ID</label>
+            <input type="text" id="reg_student_id" name="reg_student_id" required>
+
+            <label for="reg_password">Password</label>
+            <input type="password" id="reg_password" name="reg_password" required>
+
+            <button type="submit">Register</button>
+        </form>
+    </section>
+
+    <!-- Book Search -->
+    <section class="form-container">
+        <h2>Search Books</h2>
+        <form action="backend.php" method="GET">
+            <input type="hidden" name="action" value="search">
+            <input type="text" name="query" placeholder="Enter book title or author">
+            <button type="submit">Search</button>
+        </form>
+    </section>
+</main>
+
+</body>
+</html>
